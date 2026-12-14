@@ -1,0 +1,7 @@
+.pip-cache/
+.pytest_cache/
+.tmp/
+__MACOSX/
+*.docx
+*.zip
+
